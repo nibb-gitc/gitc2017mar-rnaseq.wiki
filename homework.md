@@ -49,4 +49,4 @@ less, cat, head, tail, wc, grep
 
 * 参考資料
     + [NGS基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/NGS.pdf) 
-    + [NGSデータフォーマットとクオリティコントロール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/format.pdf) 
+    + [NGS基本データフォーマットとクオリティコントロール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/format.pdf) 
