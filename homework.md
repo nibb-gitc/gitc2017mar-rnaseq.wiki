@@ -45,6 +45,8 @@ less, cat, head, tail, wc, grep
 
 以下の添付資料中で空欄となっているファイル形式名、およびコマンド行を埋めて完成させて下さい。この資料は実践編で使います。
 
-https://github.com/nibb-gitc/gitc2017mar-rnaseq/raw/master/homework/NGSbasic_homework.pdf
+[問題資料] (https://github.com/nibb-gitc/gitc2017mar-rnaseq/raw/master/homework/NGSbasic_homework.pdf)
 
 
+* [NGS基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/NGS.pdf) 
+* [NGSデータフォーマットとクオリティコントロール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/format.pdf) 
