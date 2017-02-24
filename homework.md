@@ -48,5 +48,5 @@ less, cat, head, tail, wc, grep
 * [問題資料] (https://github.com/nibb-gitc/gitc2017mar-rnaseq/raw/master/homework/NGSbasic_homework.pdf)
 
 * 参考資料
-** [NGS基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/NGS.pdf) 
-** [NGSデータフォーマットとクオリティコントロール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/format.pdf) 
++ [NGS基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/NGS.pdf) 
++ [NGSデータフォーマットとクオリティコントロール（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/format.pdf) 
