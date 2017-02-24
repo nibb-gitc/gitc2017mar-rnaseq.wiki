@@ -50,3 +50,10 @@ less, cat, head, tail, wc, grep
 
 これら2点について予習し、統計の基礎、多変量解析を学ぶ下地作り、不明な点のあぶり出しを行って本コースに臨んで下さい。
 
+## NGS基本フォーマット・基本ツールに関する宿題
+
+以下の添付資料中で空欄となっているファイル形式名、およびコマンド行を埋めて完成させて下さい。この資料は実践編で使います。
+
+https://github.com/nibb-gitc/gitc2017mar-rnaseq/raw/master/homework/NGSbasic_homework.pdf
+
+
