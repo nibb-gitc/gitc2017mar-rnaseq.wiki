@@ -30,9 +30,9 @@ less, cat, head, tail, wc, grep
 
 コースではRを使った解析を行います。Rの基本的な操作に慣れておいてください。
 
-習熟度の目安としては、PDF版Rコーステキストの、p1-39（はじめからplotによる散布図の作製まで）、は最低限マスターしておくこと。(印刷版準備編テキストの通しページで言うとp47-66上半分まで）。
+習熟度の目安としては、PDF版Rコーステキストの、p1-39（はじめからplotによる散布図の作製まで）、は最低限マスターしておくこと。
 
-* [R入門（コーステキスト）](https://github.com/nibb-unix/gitc2016b-unixr/raw/master/documents/2_R.pdf) 
+* [R入門（コーステキスト）](https://github.com/nibb-unix/gitc2017a-unixr/raw/master/documents/R.pdf) 
 
 ## 統計学に関する宿題
 
