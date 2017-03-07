@@ -4,7 +4,8 @@
 * [[ex2]] -- transcript-based mapping using bowtie2
 * [[ex3]] -- data import and visualization
 * [[ex4]] -- MA plot
-* [[ex5]] -- edgeR
+* [[ex5]] -- edgeR (classic)
+* [[ex12]] -- edgeR (linear model)
 * [[ex6]] -- clustering and PCA
 * [[ex8]] -- NGS基礎復習問題集
 * [[ex9]] -- (opt) Trinityによる de novo assembly
