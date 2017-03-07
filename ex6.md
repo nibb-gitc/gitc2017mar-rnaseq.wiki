@@ -91,6 +91,7 @@ PCAresults <- pca(inputMatrix)
 
 ``` R
 # 主成分得点（scores）から評価
+png("ex6-2_PCA_scores.png", width=480*4, height=480*7, res=200)
 par(mfrow=c(4,7))
 for (kPC1 in 1:(ncol(inputMatrix)-1)){
     for (kPC2 in (kPC1+1):ncol(inputMatrix)){
@@ -98,7 +99,10 @@ for (kPC1 in 1:(ncol(inputMatrix)-1)){
     }
 }
 
+dev.off()
+
 # 因子負荷量（loadings）から評価
+png("ex6-2_PCA_loadings.png", width=480*4, height=480*7, res=200)
 par(mfrow=c(4,7))
 for (kPC1 in 1:(ncol(inputMatrix)-1)){
     for (kPC2 in (kPC1+1):ncol(inputMatrix)){
@@ -106,6 +110,8 @@ for (kPC1 in 1:(ncol(inputMatrix)-1)){
                  markers=c("npr1.1", "sid2.2"))
     }
 }
+
+dev.off()
 ```
 
 ## ex6-3
