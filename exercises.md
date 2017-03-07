@@ -1,5 +1,6 @@
 ## 練習問題
 
+* [[ex8]] -- NGS基礎復習問題集
 * [[ex1]] -- genome-based mapping using tophat
 * [[ex2]] -- transcript-based mapping using bowtie2
 * [[ex3]] -- data import and visualization
@@ -7,7 +8,6 @@
 * [[ex5]] -- edgeR (classic)
 * [[ex12]] -- edgeR (linear model)
 * [[ex6]] -- clustering and PCA
-* [[ex8]] -- NGS基礎復習問題集
 * [[ex9]] -- (opt) Trinityによる de novo assembly
 * [[ex10]] -- Gene set analysis
 * [[ex11]] -- ErmineJ tutorial
