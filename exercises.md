@@ -6,7 +6,7 @@
 * [[ex3]] -- data import and visualization
 * [[ex4]] -- MA plot
 * [[ex5]] -- edgeR (classic)
-* [[ex12]] -- edgeR (linear model)
+* [[ex12]] -- edgeR (linear model) [working!]
 * [[ex6]] -- clustering and PCA
 * [[ex9]] -- (opt) Trinityによる de novo assembly
 * [[ex10]] -- Gene set analysis
