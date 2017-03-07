@@ -30,8 +30,6 @@ edgeRのDGEList関数でカウントデータを読み込む。
 
 ```R
 > D <- DGEList(dat, group=grp)
-> head(D)
-...
 ```
 
 
