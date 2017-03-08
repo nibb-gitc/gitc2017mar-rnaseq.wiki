@@ -20,14 +20,14 @@
 カラー版 PDF
 
 * [RNA-seq 入門 概論](https://github.com/nibb-gitc/gitc2017mar-rnaseq/blob/master/textbook/1-overview.pdf)
-* NGS 基本フォーマットとツール 補足と復習
+* [NGS 基本フォーマットとツール 補足と復習](https://github.com/nibb-gitc/gitc2017mar-rnaseq/blob/master/textbook/2-NGS.pptx.pdf)
 * NGS 基本ツール
 * 統計学入門
-* RNA-seq の解析パイプライン：基礎
+* [RNA-seq の解析パイプライン：基礎](https://github.com/nibb-gitc/gitc2017mar-rnaseq/blob/master/textbook/5-RNAseqBasic.pdf)
 * RNA-seq：ゲノムベース
-* RNA-seq：トランスクリプトベース
+* [RNA-seq：トランスクリプトベース](https://github.com/nibb-gitc/gitc2017mar-rnaseq/blob/master/textbook/7-RNAseqTranscript.pdf)
 * 多変量解析
-* 機能アノテーションと Gene Ontology 解析
+* [機能アノテーションと Gene Ontology 解析](https://github.com/nibb-gitc/gitc2017mar-rnaseq/blob/master/textbook/9-GO.pdf)
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信准教授まで (shige@nibb.ac.jp) 
 
