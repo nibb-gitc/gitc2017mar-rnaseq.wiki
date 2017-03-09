@@ -4,9 +4,9 @@
 
 ## Data
 
-(~/data/SS/以下にある）
+(~/data/SS/以下にある。以下R等コマンド例ではパスは省略しているので、適宜適切なパスを指定すること。）
 
-* arab2.txt : count table
+* arab2.txt : count table　（ノーマライズはされていない）
 
 
 ## Inspect table with spreadsheet software
