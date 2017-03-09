@@ -9,9 +9,9 @@
 * arab2.txt : count table
 
 
-## Inspect table with MS Excel
+## Inspect table with spreadsheet software
 
-１）表計算ソフトMS Excelを使って ''arab2.txt'' の中身を確認しよう。
+１）表計算ソフトMS Excel等の表計算ソフトを使って ''arab2.txt'' の中身を確認しよう。
 
 ２）MS Excelで、m1とm2のscatter plot（散布図）を書いてみよう。このふたつは同一コンディションのbiological replicateなので、発現パターンは両者で良く似ているはずである。次にm1とh1を比較しよう。このふたつはコントロールと実験群の比較なので有る程度の発現パターンの違い（すくなくともm1 vs m2よりも大きい違い）が期待される。
 
