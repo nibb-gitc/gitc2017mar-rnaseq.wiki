@@ -76,6 +76,9 @@ Programing
 * [BioPerl] (http://www.bioperl.org/wiki/Main_Page)
 * [BioPython] (http://biopython.org/wiki/Main_Page)
 
+Gene Ontolofy
+* [Gene Ontology Consortium](http://www.geneontology.org/)
+
 ### 参考図書
 
 自習の参考に。
