@@ -7,8 +7,13 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 ## Set up
 
 ### Software
-本解析に必要なソフトウェアは以下の通り。すべてbias4にインストール済みで、さらにパスが通してある。
-* Trinity (インストール場所： ~/tools/trinityrnaseq-2.2.0)
+本解析に必要なソフトウェアは以下の通り。すべてbias4にインストール済みである。
+* Trinity (インストール場所： /bio/package/Trinityrnaseq/trinityrnaseq-2.4.0)
+
+Trinityへのパスを通すために、以下のコマンドを一度だけ実行すること。
+```
+$ module load Trinityrnaseq/2.4.0
+```
 
 ### Data
 
@@ -23,7 +28,7 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 
 bias4サーバ上に、今回のトレーニングコース受講生用の臨時アカウントを作製してある。
 
-* user name: course01
+* username: course01
 * password: （配布用紙を参照の事）
 
 gitcのユーザー名でbias4サーバへ ssh ログインする。
@@ -82,7 +87,7 @@ $ tail -f run_trinitity.log
 2) Trinityソフトウェアに含まれる　`TrinityStats.pl` でassembly 諸statisticsを計算。
 
 ```
-$ ~/tools/tools/trinityrnaseq-2.2.0/util/TrinityStats.pl Trinity.fasta
+$ /bio/package/Trinityrnaseq/2.4.0/util/TrinityStats.pl Trinity.fasta
 ```
 
 結果例
