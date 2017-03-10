@@ -109,7 +109,7 @@ IGV で可視化しよう。
 IGVでbamファイルを読むためには、インデクシングをしなければいけない。sort => indexing の段階をふむ。
 
 ```
-$ samtools sort accepted_hits.bam accepted_hits.sorted
+$ samtools sort -o accepted_hits.sorted accepted_hits.bam
 # => accepted_hits.sorted.bam ができる
 $ samtools index accepted_hits.sorted.bam
 # => accepted_hits.sorted.bam.bai ができる
