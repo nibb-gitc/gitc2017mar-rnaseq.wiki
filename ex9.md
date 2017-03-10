@@ -23,13 +23,13 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 
 bias4サーバ上に、今回のトレーニングコース受講生用の臨時アカウントを作製してある。
 
-* user name: gitc
+* user name: course01
 * password: （配布用紙を参照の事）
 
 gitcのユーザー名でbias4サーバへ ssh ログインする。
 
 ```
-$ ssh gitc@bias4.nibb.ac.jp
+$ ssh course01@bias4.nibb.ac.jp
 ```
 
 今回、全員の受講生がひとつのアカウントを共有するので、ファイルが乱立して混乱しないよう、以下のルールで各人専用のディレクトリを作製し、その下で解析を行う事。
@@ -50,7 +50,7 @@ $ cd tokugawa
 
 ```sh
 $ pwd
-/home/gitc/users/tokugawa
+/home/course01/users/tokugawa
 ```
 
 L1_R1.fastq　と　D1_R1.fastq　をひとつのファイル（ファイル名：all.fastq）にまとめる。
